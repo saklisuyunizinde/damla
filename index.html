@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saklı Suyun İzinde | DAMLA — Sanal Su Farkındalığı</title>
+  <meta name="description" content="Lise öğrencilerinin sanal su farkındalığını geliştiren etkinlikler ve DAMLA mobil uygulaması: TÜBİTAK proje raporunun web sitesi." />
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">İçeriğe geç</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Saklı Suyun İzinde ana sayfa">
+      <img src="assets/logo.png" alt="" width="34" height="34" />
+      <span class="brand-text">
+        <strong>Saklı Suyun İzinde</strong>
+        <small>DAMLA · Sanal su farkındalığı</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Bölümler">
+      <a href="#ozet">Özet</a>
+      <a href="#sanal-su">Sanal su</a>
+      <a href="#urun">Ürün dene</a>
+      <a href="#moduller">Modüller</a>
+      <a href="#etkinlikler">Etkinlikler</a>
+      <a href="#sonuclar">Sonuçlar</a>
+    </nav>
+    <a class="nav-cta" href="#moduller">DAMLA'yı tanı</a>
+  </header>
+
+  <main id="main">
+    <!-- GİRİŞ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker kicker-lime">TÜBİTAK 2204-A · Coğrafya · Ekolojik okuryazarlık</p>
+        <h1 id="hero-title">Saklı Suyun<br />İzinde</h1>
+        <p class="lede">Görünmeyen suyu gör. Bir tişörtün, bir ekmeğin, bir fincan kahvenin ardında saklanan suyu keşfet; günlük tercihinin su kaynaklarına etkisini fark et.</p>
+        <div class="hero-actions">
+          <a class="btn btn-lime" href="https://github.com/bekircoding/damla/releases/download/v1.2.2/Damla-1.2.2-BUINDIRILIR.apk" download="Damla-1.2.2.apk" rel="noopener">DAMLA uygulamasını indir (APK)</a>
+          <a class="btn btn-ghost" href="#urun">Bir ürünün suyunu dene</a>
+        </div>
+        <p class="download-note">Android içindir. Uygulama GitHub deposundaki sürüm dosyasından indirilir.</p>
+        <ul class="hero-tags" aria-label="Proje özeti">
+          <li>64 lise öğrencisi</li>
+          <li>8 hafta</li>
+          <li>11 etkinlik</li>
+          <li>5 modüllü DAMLA uygulaması</li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 480 520" role="presentation">
+          <!-- tebeşir karalamaları -->
+          <g class="chalk" fill="none" stroke-linecap="round">
+            <path d="M52 120 q24 -34 48 -6 q18 -22 40 2" />
+            <path d="M398 96 l14 -20 M414 112 l24 -8 M372 82 l-2 -24" />
+            <path d="M36 320 q-18 26 6 42" />
+            <path d="M424 350 q28 18 10 52" />
+            <circle cx="420" cy="200" r="10" />
+            <path d="M78 206 l16 6 M70 226 l22 2" />
+            <path d="M356 420 q34 10 46 -18" />
+            <path d="M64 428 q22 16 48 6" />
+          </g>
+          <!-- zemin su halkaları -->
+          <g class="ripple" fill="none" stroke-linecap="round">
+            <ellipse cx="240" cy="452" rx="170" ry="26" />
+            <ellipse cx="240" cy="452" rx="120" ry="17" />
+            <ellipse cx="240" cy="452" rx="70" ry="9" />
+          </g>
+          <!-- damla karakteri -->
+          <g class="drop-char">
+            <path class="drop-body" d="M240 52 C240 52 372 214 372 318 A132 132 0 1 1 108 318 C108 214 240 52 240 52 Z" />
+            <path class="drop-shine" d="M176 250 C168 286 176 326 204 350" />
+            <ellipse class="drop-cheek" cx="156" cy="356" rx="18" ry="10" />
+            <ellipse class="drop-cheek" cx="324" cy="356" rx="18" ry="10" />
+            <g class="face">
+              <ellipse cx="196" cy="312" rx="15" ry="19" />
+              <ellipse cx="284" cy="312" rx="15" ry="19" />
+              <circle cx="200" cy="306" r="5" />
+              <circle cx="288" cy="306" r="5" />
+              <path d="M212 364 q28 26 56 0" fill="none" />
+            </g>
+            <!-- kollar -->
+            <g class="limbs" fill="none">
+              <path d="M116 352 q-52 -8 -62 34" />
+              <path d="M364 352 q52 -8 62 34" />
+              <circle cx="52" cy="392" r="13" class="glove" />
+              <circle cx="428" cy="392" r="13" class="glove" />
+            </g>
+            <!-- ayaklar -->
+            <g class="limbs" fill="none">
+              <path d="M196 440 q-6 18 -24 20" />
+              <path d="M284 440 q6 18 24 20" />
+            </g>
+          </g>
+          <!-- küçük damlalar -->
+          <g class="mini-drops">
+            <path d="M104 160 c0 0 18 22 18 34 a18 18 0 1 1 -36 0 c0 -12 18 -34 18 -34 z" />
+            <path d="M390 258 c0 0 13 16 13 25 a13 13 0 1 1 -26 0 c0 -9 13 -25 13 -25 z" />
+            <path d="M334 132 c0 0 10 12 10 19 a10 10 0 1 1 -20 0 c0 -7 10 -19 10 -19 z" />
+          </g>
+        </svg>
+        <span class="art-note art-note-a">saklı su</span>
+        <span class="art-note art-note-b">görünmeyen suyu gör</span>
+      </div>
+    </section>
+
+    <!-- ÖZET -->
+    <section class="section summary" id="ozet" aria-labelledby="ozet-title">
+      <div class="summary-card">
+        <p class="kicker">Rapor özeti</p>
+        <h2 id="ozet-title">Özet</h2>
+        <p class="summary-text">Gıda, tekstil ve endüstriyel ürünlerin üretiminde kullanılan ancak tüketici tarafından doğrudan görülemeyen su, sanal su olarak adlandırılmaktadır. Su kaynakları üzerindeki baskının artması, su tasarrufu anlayışının sanal su tüketimini de kapsayacak biçimde geliştirilmesini gerekli kılmaktadır. Bu doğrultuda araştırmada lise öğrencilerinin günlük tüketim tercihlerinin su kaynakları üzerindeki etkilerini fark etmeleri, su okuryazarlığı ve sanal su farkındalığı düzeylerinin artırılması amaçlanmıştır. Bu amaçla deneyime dayalı, etkileşimli ve katılımcı yöntemler içeren 11 etkinlik hazırlanmış, etkinliklerin sürdürülebilirliğini desteklemek üzere beş modülden oluşan “DAMLA” mobil uygulaması geliştirilmiştir. Görünmeyen su tüketiminin somutlaştırılması ve sanal su farkındalığının kazandırılmasına yönelik bir eğitim materyalinin geliştirilmesi araştırmanın özgün yönünü ifade etmektedir. Araştırmanın problemi, “Sanal su farkındalığına yönelik hazırlanan etkinliklerin ve DAMLA uygulamasının lise öğrencilerinin su okuryazarlığı ve sanal su farkındalığı düzeylerine etkisi nedir?” şeklinde belirlenmiştir. Araştırma ön test-son test kontrol gruplu yarı deneysel desende nicel bir araştırmadır. Araştırmanın çalışma grubu yaş ve cinsiyet bakımından özdeş deney ve kontrol gruplarında 32’şer olmak üzere toplam 64 öğrenciden oluşmaktadır. Deney grubuyla sekiz hafta boyunca etkinlikler gerçekleştirilmiştir. Uygulama öncesinde ve sonrasında “Su Okuryazarlığı Ölçeği” ve araştırmacılar tarafından hazırlanan “Sanal Su Farkındalık Ölçeği” kullanılmıştır. Veriler SPSS 27.0 programında bağımlı ve bağımsız örneklemler t-testleriyle analiz edilmiştir. Analiz sonuçlarına göre iki ölçekten elde edilen toplam puan ortalamalarının deney grubunda son test lehine, deney ve kontrol grupları arasında ise deney grubu lehine anlamlı olarak farklılaştığı tespit edilmiştir. Elde edilen sonuçlar doğrultusunda sanal su farkındalığına yönelik etkinliklerin ve etkinlikleri desteklemek amacıyla geliştirilen “DAMLA” uygulamasının lise öğrencilerinin su okuryazarlığı ve sanal su farkındalığı düzeyleri üzerinde olumlu etkisinin olduğu ifade edilebilir.</p>
+        <p class="summary-keywords"><strong>Anahtar Kelimeler: Sanal Su, Su Okuryazarlığı, Sanal Su Farkındalığı, Lise Öğrencileri, Dijital Uygulama.</strong></p>
+      </div>
+    </section>
+
+    <!-- SAYILAR -->
+    <section class="strip" aria-label="Çalışmanın sayıları">
+      <div class="strip-grid">
+        <div class="stat">
+          <span class="stat-num"><span data-count="64">0</span></span>
+          <p>lise öğrencisi: 32 deney, 32 kontrol grubu</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num"><span data-count="8">0</span> hafta</span>
+          <p>deneyim ve etkileşime dayalı uygulama süresi</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num"><span data-count="11">0</span></span>
+          <p>okul içi ve okul dışı sanal su etkinliği</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num"><span data-count="5">0</span> modül</span>
+          <p>beş bölümlü DAMLA Android uygulaması</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SANAL SU -->
+    <section class="section" id="sanal-su" aria-labelledby="sanal-title">
+      <div class="section-head">
+        <p class="kicker">Kavram</p>
+        <h2 id="sanal-title">Görmediğin su, musluktan akan sudan çok daha fazla.</h2>
+        <p class="section-lead">Bir ürünün üretiminde kullanılan ama tüketici tarafından görülemeyen suya <strong>sanal su</strong> denir. Su ayak izi ise doğrudan ve dolaylı su tüketimini su kirliliğiyle birlikte ele alan daha geniş bir göstergedir.</p>
+      </div>
+
+      <div class="water-grid">
+        <article class="water-card">
+          <span class="water-dot dot-green" aria-hidden="true"></span>
+          <h3>Yeşil su</h3>
+          <p>Yağıştan karşılanan ve ürünün yetiştiği toprakta kullanılan su.</p>
+        </article>
+        <article class="water-card">
+          <span class="water-dot dot-blue" aria-hidden="true"></span>
+          <h3>Mavi su</h3>
+          <p>Yüzey ve yer altı kaynaklarından çekilen tatlı su.</p>
+        </article>
+        <article class="water-card">
+          <span class="water-dot dot-grey" aria-hidden="true"></span>
+          <h3>Gri su</h3>
+          <p>Kirliliği seyreltmek için gereken tatlı su miktarı.</p>
+        </article>
+      </div>
+
+      <div class="trade-card">
+        <div class="trade-copy">
+          <p class="kicker">Sanal su ticareti</p>
+          <h3>Ürün ticareti, aynı zamanda görünmeyen bir su aktarımıdır.</h3>
+          <p>Su kaynağı sınırlı bir ülke, üretimi yoğun su isteyen bir ürünü ithal ederek kendi suyunu koruyabilir. Bu yüzden bir tişörtü veya bir paket gıdayı tüketmek, başka bir bölgenin su kaynağına da dolaylı bir talep oluşturur.</p>
+          <ul class="plain-list">
+            <li>Gıda israfını azaltmak, o ürün için harcanan suyu da korur.</li>
+            <li>Gereksiz alışverişi sınırlamak ve ürünün ömrünü uzatmak su tasarrufudur.</li>
+            <li>Suyun çevresel etkisi, miktarın yanı sıra kaynağına ve üretim koşullarına bağlıdır.</li>
+          </ul>
+        </div>
+        <blockquote class="pull">
+          “Sanal su, gerçekte kullanılmayan su değil; üretim sırasında harcanan ama son kullanıcının göremediği sudur.”
+          <cite>Akkuş, 2026’dan uyarlanmıştır</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ÜRÜN DENE -->
+    <section class="section section-tint" id="urun" aria-labelledby="urun-title">
+      <div class="section-head">
+        <p class="kicker">Dene</p>
+        <h2 id="urun-title">Bir ürünün ardında ne kadar su var?</h2>
+        <p class="section-lead">Bir ürün ara, miktarını gir ve tahmini su ayak izini gör. Daha düşük ayak izli bir alternatif seçilirse ne kadar su yolundan çıkar, karşılaştır.</p>
+      </div>
+
+      <div class="lookup">
+        <div class="lookup-panel">
+          <label class="field-label" for="product-search">Ürün ara</label>
+          <div class="search-row">
+            <input id="product-search" type="search" autocomplete="off" placeholder="Örn. sığır eti, kahve, peynir…" aria-describedby="search-hint" />
+            <button id="search-btn" class="btn btn-primary" type="button">Bul</button>
+          </div>
+          <p id="search-hint" class="hint">Katalogdaki 28 ürün grubundan arayabilirsin.</p>
+          <div class="chips" id="popular-chips" aria-label="Sık arananlar"></div>
+          <div class="results" id="product-results" role="listbox" aria-label="Ürün sonuçları" hidden></div>
+
+          <div class="amount-row">
+            <label class="field-label" for="amount">Miktar</label>
+            <div class="amount-inputs">
+              <input id="amount" type="number" min="1" max="5000" step="1" value="100" inputmode="numeric" />
+              <select id="unit" aria-label="Birim">
+                <option value="g">gram (g)</option>
+                <option value="ml">mililitre (ml)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="lookup-result" id="lookup-result" aria-live="polite">
+          <p class="result-empty" id="result-empty">Henüz ürün seçilmedi. Soldan bir ürün ara ya da popüler ürünlerden birine dokun.</p>
+          <div id="result-body" hidden>
+            <p class="kicker" id="result-category">Kategori</p>
+            <h3 id="result-name">Ürün</h3>
+            <p class="result-litres"><span id="result-litres">0</span><small>litre</small></p>
+            <p class="result-formula" id="result-formula"></p>
+            <p class="result-source" id="result-source"></p>
+            <div class="result-alt">
+              <h4>Daha düşük ayak izli alternatifler</h4>
+              <ul id="result-alts"></ul>
+            </div>
+            <p class="disclaimer">Bu değer doğrulanmış bir ölçüm değil, kategori ortalamasından türetilmiş bir tahmindir. Gerçek miktar ürüne, markaya ve üretim yerine göre değişir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODÜLLER -->
+    <section class="section" id="moduller" aria-labelledby="modul-title">
+      <div class="section-head">
+        <p class="kicker">DAMLA uygulaması</p>
+        <h2 id="modul-title">Beş modül, tek alışkanlık: görünmeyen suyu fark etmek.</h2>
+        <p class="section-lead">“Görünmeyen Suyu Gör” sloganıyla geliştirilen Android uygulaması; bilgi edinme, günlük takip, oyunlaştırma ve sosyal etkileşimi bir araya getirir.</p>
+      </div>
+
+      <div class="module-grid">
+        <article class="module-card module-feature">
+          <div class="module-copy">
+            <span class="module-no">01</span>
+            <h3>Barkod Okutma</h3>
+            <p>Barkodu kamerayla okut veya numarayı elle gir. Ürün bilgisi Open Food Facts’ten gelir; kategori tahmini, güven düzeyi ve litre değeri ekranda görünür.</p>
+            <p class="module-note">Litre değeri kategori ortalamasına dayalı tahmindir; doğrulanmış ölçüm değildir.</p>
+          </div>
+          <img class="phone" src="assets/ekran-barkod.png" alt="DAMLA uygulamasının Barkod ekranı: ürün arama alanı ve test barkodları." loading="lazy" />
+        </article>
+
+        <article class="module-card module-feature">
+          <div class="module-copy">
+            <span class="module-no">02</span>
+            <h3>Günlük Kullanım</h3>
+            <p>Tükettiğin ürünlerin tahmini su ayak izi günlük olarak kaydedilir. Son yedi günün toplamı grafiklerle karşılaştırılır. Veriler cihazda saklanır, çevrimdışı çalışır.</p>
+            <p class="module-note">2.500 litrelik hedef bilimsel bir sınır değil, farkındalık göstergesidir.</p>
+          </div>
+          <img class="phone" src="assets/ekran-gunluk.png" alt="DAMLA uygulamasının Günlük ekranı: günlük toplam ve son 7 gün grafiği." loading="lazy" />
+        </article>
+
+        <article class="module-card module-feature">
+          <div class="module-copy">
+            <span class="module-no">03</span>
+            <h3>Su Rehberi</h3>
+            <p>Sanal su, su ayak izi, yeşil, mavi ve gri su ile sanal su ticareti üzerine 20 hazır soru ve yanıt. İnternet gerekmez; bilimsel yayın bağlantılarıyla konu derinleşir.</p>
+            <p class="module-note">Hazır yanıtlar denetlenebilir ve tutarlı kalır; canlı model kullanılmaz.</p>
+          </div>
+          <img class="phone" src="assets/ekran-rehber.png" alt="DAMLA uygulamasının Rehber ekranı: hazır sorular ve sanal su ticareti bilgi notu." loading="lazy" />
+        </article>
+
+        <article class="module-card module-feature">
+          <div class="module-copy">
+            <span class="module-no">04</span>
+            <h3>Su Kenti Oyunu</h3>
+            <p>Daha düşük ayak izli alternatif seçtiğinde kazandığın oyun kredisiyle üç boyutlu bir kıyı kenti kur. 25 parselin biri korunan göl; 11 yapı türü, nüfus, su dengesi ve 30 günlük ilerleme var.</p>
+            <p class="module-note">Krediler ve yapı su değerleri oyun parametresidir; gerçek ölçüm değildir.</p>
+          </div>
+          <img class="phone" src="assets/ekran-kenti.png" alt="DAMLA uygulamasının Su Kenti ekranı: üç boyutlu kent sahnesi." loading="lazy" />
+        </article>
+
+        <article class="module-card module-wide">
+          <div>
+            <span class="module-no">05</span>
+            <h3>Forum</h3>
+            <p>Öğrenciler takma adla sanal su, su ayak izi ve bilinçli tüketim üzerine konu açar, deneyimlerini paylaşır. Hesap ve kimlik bilgisi istenmez; sunucuda yalnızca okuma ve ekleme izni vardır.</p>
+          </div>
+          <div class="wide-meta">
+            <span>Takma adla katılım</span>
+            <span>Hesapsız</span>
+            <span>Topluluk moderasyonu</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ETKİNLİKLER -->
+    <section class="section section-dark" id="etkinlikler" aria-labelledby="etkinlik-title">
+      <div class="section-head">
+        <p class="kicker kicker-lime">Program</p>
+        <h2 id="etkinlik-title">Sekiz hafta, on bir etkinlik.</h2>
+        <p class="section-lead">Araştırma, tartışma, iş birlikli öğrenme, örnek olay, problem çözme ve oyunlaştırma. Etkinlikler okul içinde ve dışında, DAMLA uygulamasıyla birlikte yürütüldü.</p>
+      </div>
+
+      <ol class="activity-grid">
+        <li><span>01</span><h3>Sanal Su Farkındalığı Sunumu</h3><p>Sanal su kavramı ve DAMLA uygulamasının modülleri tanıtıldı.</p></li>
+        <li><span>02</span><h3>Sanal Su Dedektifleri</h3><p>Seçilen ürünlerin üretim aşamalarındaki görünmeyen su araştırıldı.</p></li>
+        <li><span>03</span><h3>Bir Günlük Su İzimin Peşinde</h3><p>Örnek tüketim listelerinin su ayak izi hesaplanıp alternatifler geliştirildi.</p></li>
+        <li><span>04</span><h3>Sanal Su Marketi</h3><p>Su ayak izi etiketi öncesi ve sonrası alışveriş tercihleri karşılaştırıldı.</p></li>
+        <li><span>05</span><h3>Ürünlerin Su Yolculuğu</h3><p>Üretim zincirindeki su kullanımı incelenip posterler hazırlandı.</p></li>
+        <li><span>06</span><h3>Üretim Zinciri Simülasyonu</h3><p>Sınırlı su bütçesiyle üretici ve tüketici rolleri canlandırıldı.</p></li>
+        <li><span>07</span><h3>Su Krizi Karar Masası</h3><p>Paydaşlar kuraklık sorununa ortak çözüm önerileri geliştirdi.</p></li>
+        <li><span>08</span><h3>Küresel Ticaret ve Sanal Su</h3><p>Ülke rolleriyle temsili ticaret yapılıp sonuçlar karşılaştırıldı.</p></li>
+        <li><span>09</span><h3>Su Dostu Menü Tasarımı</h3><p>Menülerin su ayak izi hesaplandı, daha düşük izli menüler tasarlandı.</p></li>
+        <li><span>10</span><h3>Sanal Su Reklam Ajansı</h3><p>Bilimsel verilere dayalı afiş ve kamu spotu senaryoları üretildi.</p></li>
+        <li><span>11</span><h3>Markette Görünmeyen Su</h3><p>Kantin ürünlerinin tahmini su ayak izi etiketleri hazırlandı ve yerleştirildi.</p></li>
+      </ol>
+
+      <div class="photo-row">
+        <figure>
+          <img src="assets/etkinlik-1.jpg" alt="Sunum salonunda öğrencilere sanal su sunumu yapılıyor." loading="lazy" />
+          <figcaption>Sunum ve uygulama tanıtımı</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/etkinlik-2.jpg" alt="Öğrenciler sınıfta projeksiyondaki etkileşimli etkinliği izliyor." loading="lazy" />
+          <figcaption>Etkileşimli etkinlikler</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/etkinlik-3.jpg" alt="Öğrenciler sınıfta akıllı tahtadaki etkinliğe katılıyor." loading="lazy" />
+          <figcaption>Sınıf içi uygulamalar</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SONUÇLAR -->
+    <section class="section" id="sonuclar" aria-labelledby="sonuc-title">
+      <div class="section-head">
+        <p class="kicker">Bulgular</p>
+        <h2 id="sonuc-title">Son testte deney grubu açık ara önde.</h2>
+        <p class="section-lead">Ön test–son test kontrol gruplu yarı deneysel desen. Ölçekler 5’li Likert; puanlar 1–5 arasında ortalamadır. Uygulama öncesinde gruplar arasında anlamlı fark yoktu (p &gt; .05).</p>
+      </div>
+
+      <div class="findings">
+        <div class="chart-card">
+          <div class="chart-legend">
+            <span><i class="lg-pre"></i> Ön test</span>
+            <span><i class="lg-post"></i> Son test</span>
+          </div>
+          <div class="chart" id="chart" role="img" aria-label="Deney grubu su okuryazarlığı puanı 2,62'den 4,20'ye, sanal su farkındalığı 2,45'ten 4,41'e yükseldi. Kontrol grubunda puanlar değişmedi.">
+            <div class="chart-group">
+              <div class="chart-title">Su okuryazarlığı</div>
+              <div class="bars">
+                <div class="bar-row"><span class="bar-label">Deney</span><div class="bar-track"><div class="bar bar-pre" data-val="2.62" style="--v: 52.4%"><em>2,62</em></div><div class="bar bar-post" data-val="4.20" style="--v: 84%"><em>4,20</em></div></div></div>
+                <div class="bar-row"><span class="bar-label">Kontrol</span><div class="bar-track"><div class="bar bar-pre" data-val="2.67" style="--v: 53.4%"><em>2,67</em></div><div class="bar bar-post light" data-val="2.69" style="--v: 53.8%"><em>2,69</em></div></div></div>
+              </div>
+            </div>
+            <div class="chart-group">
+              <div class="chart-title">Sanal su farkındalığı</div>
+              <div class="bars">
+                <div class="bar-row"><span class="bar-label">Deney</span><div class="bar-track"><div class="bar bar-pre" data-val="2.45" style="--v: 49%"><em>2,45</em></div><div class="bar bar-post" data-val="4.41" style="--v: 88.2%"><em>4,41</em></div></div></div>
+                <div class="bar-row"><span class="bar-label">Kontrol</span><div class="bar-track"><div class="bar bar-pre" data-val="2.50" style="--v: 50%"><em>2,50</em></div><div class="bar bar-post light" data-val="2.47" style="--v: 49.4%"><em>2,47</em></div></div></div>
+              </div>
+            </div>
+            <div class="chart-axis" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+          </div>
+        </div>
+
+        <div class="finding-cards">
+          <article class="finding-card">
+            <span class="finding-big">2,62 → 4,20</span>
+            <h3>Su okuryazarlığı</h3>
+            <p>Deney grubunda anlamlı artış (t = −12,43; p &lt; .05). Kontrol grubunda değişim anlamsız (2,67 → 2,69; p &gt; .05).</p>
+          </article>
+          <article class="finding-card">
+            <span class="finding-big">2,45 → 4,41</span>
+            <h3>Sanal su farkındalığı</h3>
+            <p>Deney grubunda en büyük puan artışı (t = −14,95; p &lt; .05). Kontrol grubunda değişim anlamsız (2,50 → 2,47; p &gt; .05).</p>
+          </article>
+          <article class="finding-card finding-accent">
+            <span class="finding-big">32 + 32</span>
+            <h3>Çalışma grubu</h3>
+            <p>2026–2027 öğretim yılında 9, 10 ve 11. sınıf düzeyinde 64 gönüllü öğrenci. Ön testte gruplar denk, son testte fark deney grubu lehine (p &lt; .001).</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="validity">
+        <div>
+          <h3>Nasıl ölçüldü?</h3>
+          <p>Veriler SPSS 27.0 ile bağımlı ve bağımsız örneklemler t-testleriyle analiz edildi. Normallik için Skewness ve Kurtosis değerleri +2 ile −2 aralığında bulundu.</p>
+        </div>
+        <ul class="plain-list">
+          <li><strong>Su Okuryazarlığı Ölçeği:</strong> 30 madde, 3 boyut (su tasarrufu, su bilinci, su duyarlılığı); Cronbach alfa 0,89.</li>
+          <li><strong>Sanal Su Farkındalık Ölçeği:</strong> araştırmacılar tarafından geliştirilen 25 madde, 4 alt boyut, 5’li Likert; Cronbach alfa 0,80.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ÖNERİLER -->
+    <section class="section section-tint" id="oneriler" aria-labelledby="oneri-title">
+      <div class="section-head">
+        <p class="kicker">Öneriler</p>
+        <h2 id="oneri-title">Sanal su farkındalığı okuldan topluma yayılsın.</h2>
+      </div>
+      <div class="recommend-grid">
+        <article><h3>Eğitim programları</h3><p>Sanal su ve su ayak izi, öğretim programlarına disiplinler arası bir yaklaşımla dahil edilsin; öğretmenlere hizmet içi eğitim verilsin.</p></article>
+        <article><h3>Okul uygulamaları</h3><p>Sanal su marketleri, üretim zinciri simülasyonları ve oyun temelli etkinlikler yaygınlaşsın; kantin ürünlerinde tahmini su ayak izi etiketleri kullanılsın.</p></article>
+        <article><h3>Dijital araçlar</h3><p>DAMLA farklı eğitim kademelerine uyarlansın; ürün veri tabanı genişletilsin ve bölgesel üretim koşulları hesaba katılsın.</p></article>
+        <article><h3>Kurumlar ve sektör</h3><p>Kamu kampanyaları sanal suyu da kapsasın; gıda ve tekstil ürünlerinde anlaşılır, karşılaştırılabilir su ayak izi bilgisi yer alsın.</p></article>
+        <article><h3>Aile ve toplum</h3><p>Aile katılımlı etkinliklerle kazanımlar ev ortamına taşınsın; halk eğitimi ve sivil toplum çalışmalarında sanal suya yer verilsin.</p></article>
+        <article><h3>Yeni araştırmalar</h3><p>Farklı yaş gruplarında daha geniş örneklemlerle çalışılsın; kalıcılık testleriyle uzun vadeli etki ve tüketim davranışına yansıma izlensin.</p></article>
+      </div>
+    </section>
+
+    <!-- EKİP / KAYNAK -->
+    <section class="section" id="kaynak" aria-labelledby="kaynak-title">
+      <div class="section-head">
+        <p class="kicker">Proje ve kaynaklar</p>
+        <h2 id="kaynak-title">Saklı Suyun İzinde</h2>
+        <p class="section-lead">Proje adı: “Saklı Suyun İzinde (Sanal Su Farkındalığına Yönelik Bir Uygulama Önerisi)”. Proje ana alanı Coğrafya, tematik alanı ekolojik okuryazarlık; TÜBİTAK 2204-A Lise Öğrencileri Araştırma Projeleri Yarışması başvurusu.</p>
+      </div>
+
+      <div class="source-grid">
+        <div class="source-card">
+          <h3>Yapay zekâ kullanım beyanı</h3>
+          <p>Metinlerin düzenlenmesi, yabancı dilden çeviri, kaynakçanın biçimlendirilmesi ve DAMLA uygulamasının geliştirilmesi için yapay zekâ araçlarından destek alınmıştır. Öneriler, metinler ve yazılım kodu araştırmacılar tarafından değerlendirilmiş, düzenlenmiş ve işlevsel olarak test edilmiştir.</p>
+        </div>
+        <div class="source-card">
+          <h3>Veri ve yöntem notu</h3>
+          <p>Ürün bilgileri topluluk katkılı Open Food Facts veri tabanından gelir. Su ayak izi değerleri Water Footprint Network küresel ürün grubu ortalamalarına ve literatür aralıklarına dayanır. Litre değerleri ve kent kredileri tahmindir; gerçek ölçüm veya fatura karşılığı değildir.</p>
+        </div>
+      </div>
+
+      <details class="refs">
+        <summary>Kaynakça (24 çalışma)</summary>
+        <ol>
+          <li>Akkuş, A. (2026). “Metada ‘saklı su’”, Memleket Siyaset Yönetim, 21 (47), 179–199.</li>
+          <li>Anaç, S., Özçakal, E., Pamuk Mengü, G. (2011). “Sanal su kavramı ve su yönetiminde önemi”, Ege Üniversitesi Ziraat Fakültesi Dergisi, 48 (2), 159–164.</li>
+          <li>Balgalmış, E., Işık-Ceyhan, E. (2019). “Dörtgenlerin ilişkilendirme becerisinin gelişimine yönelik öğretiminin 7. sınıf öğrencilerinin erişi düzeylerine etkisi”, Turkish Journal of Computer and Mathematics Education, 10 (1), 130–156.</li>
+          <li>Bilancini, E., Boncinelli, L., Di Paolo, R. (2023). “Game-based education promotes practices supporting sustainable water use”, Ecological Economics, 208, 107801.</li>
+          <li>Büyüköztürk, Ş. vd. (2020). Bilimsel araştırma yöntemleri (28. Baskı). Ankara: Pegem Akademi.</li>
+          <li>Çepni, S. (2018). Araştırma ve proje çalışmalarına giriş (8. Baskı). Trabzon: Celepler Matbaacılık.</li>
+          <li>Çil Koçyiğit, S., Güngör Tanç, Ş., Temelli, F. (2025). “Ekolojik ayak izi: İİBF öğrencilerinin farkındalığı üzerine bir araştırma”, Akademik Araştırmalar ve Çalışmalar Dergisi, 17 (32), 320–337.</li>
+          <li>Demirel, M. (2023). “Ticaret metası olarak su: Su ayak izi, sanal su ve sanal su ticareti”, Akademik İzdüşüm Dergisi, 8 (2), 373–406.</li>
+          <li>Fraenkel, J. R., Wallen, N. E., Hyun, H. H. (2012). How to design and evaluate research in education (8. Baskı). New York: McGraw-Hill.</li>
+          <li>Karakaş, H., Doğan, A., Sarıkaya, R. (2016). “Etkinlik temelli eğitimin üstün yetenekli öğrencilerin ekolojik ayak izi farkındalığına etkisi”, Turkish Studies, 11 (3), 1365–1386.</li>
+          <li>Karasar, N. (2005). Bilimsel araştırma yöntemi (17. Baskı). Ankara: Nobel Yayın Dağıtım.</li>
+          <li>McCarroll, M., Hamann, H. (2020). “What we know about water: A water literacy review”, Water, 12 (10), 2803.</li>
+          <li>Mekonnen, M. M., Hoekstra, A. Y. (2011). “The green, blue and grey water footprint of crops and derived crop products”, Hydrology and Earth System Sciences, 15 (5), 1577–1600.</li>
+          <li>Mekonnen, M. M., Hoekstra, A. Y. (2012). “A global assessment of the water footprint of farm animal products”, Ecosystems, 15 (3), 401–415.</li>
+          <li>Mola, H., Şahin Kutlu, Ş., Sumer Adin, S. (2025). “Ekolojik ayak izi farkındalığı: Türkiye’de gençler üzerine bir araştırma”, Dynamics in Social Sciences and Humanities, 6 (1), 1–9.</li>
+          <li>Muratoğlu, A. (2020). “Üretimin su ayak izinin incelenmesi: Diyarbakır ili için bir vaka çalışması”, Gazi Üniversitesi Mühendislik Mimarlık Fakültesi Dergisi, 35 (2), 845–858.</li>
+          <li>Open Food Facts. (t.y.). Introduction to Open Food Facts API documentation. https://openfoodfacts.github.io/openfoodfacts-server/api/</li>
+          <li>Özerdinç, F., Hamalosmanoğlu, M. (2021). “Ortaokul öğrencilerinin su ayak izi, su farkındalığı ve su okuryazarlığı hakkındaki görüşleri”, Anadolu Öğretmen Dergisi, 5 (2), 296–315.</li>
+          <li>Özgün, G., Açıkgöz, A. (2024). “Sağlık teknikerliği öğrencilerinde doğa ve çevre bilinci eğitiminin su kullanımı tutum ve davranışlarına etkisi”, Sürekli Tıp Eğitimi Dergisi, 33 (5), 331–341.</li>
+          <li>Saral, İ. (2025). “Su kullanımı farkındalığı, sorumluluğu ve doğayla ilişkinin su ayak izi ile sorumlu tüketim davranışlarına etkisi”, Bucak İşletme Fakültesi Dergisi, 8 (2), 128–141.</li>
+          <li>Shadish, W. R., Cook, T. D., Campbell, D. T. (2002). Experimental and quasi-experimental designs for generalized causal inference. Boston: Houghton Mifflin.</li>
+          <li>Sözcü, U., Türker, A. (2020). “Su okuryazarlığı ölçeğinin geliştirilmesi”, Üçüncü Sektör Sosyal Ekonomi Dergisi, 55 (2), 1155–1168.</li>
+          <li>Şimşek, T. (2020). “Bazı demografik özelliklere göre liseli gençlerin ekolojik ayak izi farkındalıkları ve çevre dostu davranışları”, Sosyal Bilimler Akademi Dergisi, 3 (2), 139–169.</li>
+          <li>Turan, E. S. (2017). “Türkiye’nin su ayak izi değerlendirmesi”, Türk Hijyen ve Deneysel Biyoloji Dergisi, 74 (Ek 1), 55–62.</li>
+          <li>Van de Wetering, J. vd. (2022). “Does environmental education benefit environmental outcomes in children and adolescents? A meta-analysis”, Journal of Environmental Psychology, 81, 101782.</li>
+          <li>Venckute, M., Moreira da Silva, M., Figueiredo, M. (2017). “Education as a tool to reduce the water footprint of young people”, Millenium, 2 (4), 101–111.</li>
+          <li>Water Footprint Network. (t.y.). Interactive tools: Product Gallery. https://www.waterfootprint.org/resources/interactive-tools/</li>
+          <li>Willson, V. L., Putnam, R. R. (1982). “A meta-analysis of pretest sensitization effects in experimental design”, American Educational Research Journal, 19 (2), 249–258.</li>
+          <li>Yentür, M. M., Sözcü, U., Aydınözü, D. (2022). “Lise öğrencilerinin su okuryazarlık düzeylerinin tespit edilmesi: İstanbul ili örneği”, Ondokuz Mayıs Üniversitesi Eğitim Fakültesi Dergisi, 41 (1), 381–421.</li>
+          <li>Zhang, S. vd. (2025). “Does understanding water footprint and virtual water concepts promote water conservation?”, Water, 17 (24), 3480.</li>
+        </ol>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="" width="40" height="40" />
+      <div>
+        <strong>Saklı Suyun İzinde</strong>
+        <span>Görünmeyen suyu gör.</span>
+      </div>
+    </div>
+    <p class="footer-note">Bu site, TÜBİTAK 2204-A proje raporundaki bulguları tanıtmak için hazırlanmıştır. Ürün su ayak izi değerleri ve oyun kredileri tahmindir; doğrulanmış ölçüm değildir.</p>
+    <a class="to-top" href="#top" aria-label="Sayfanın başına dön">↑ Başa dön</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
