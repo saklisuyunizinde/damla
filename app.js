@@ -45,6 +45,16 @@ const litres = (product, amount) => (product.rate * amount) / 1000;
 
 const $ = (sel) => document.querySelector(sel);
 
+/* ---------- Başa dön ---------- */
+const toTopLinks = document.querySelectorAll('.to-top, a.brand');
+toTopLinks.forEach((link) => {
+  link.addEventListener('click', (event) => {
+    event.preventDefault();
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    if (history.replaceState) history.replaceState(null, '', window.location.pathname + window.location.search);
+  });
+});
+
 function normalizeSearch(value) {
   return trLower(value)
     .replace(/ı/g, 'i')
