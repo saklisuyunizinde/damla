@@ -242,8 +242,8 @@ p { margin: 0; }
   padding: clamp(24px, 3.6vw, 44px);
 }
 .summary-card h2 { font-size: clamp(32px, 4vw, 46px); margin-bottom: 18px; }
-.summary-text { font-size: 17px; color: var(--muted); line-height: 1.75; }
-.summary-keywords { font-size: 15px; color: var(--teal); margin-top: 18px; }
+.summary-text { font-size: 17px; color: var(--muted); line-height: 1.75; text-align: justify; text-justify: inter-word; }
+.summary-keywords { font-size: 15px; color: var(--teal); margin-top: 18px; text-align: justify; }
 
 /* STRIP */
 .strip {
